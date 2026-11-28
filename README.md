@@ -69,7 +69,7 @@ Conformément aux consignes de remise, l'archive exécutable inclut à la fois l
 jar cfm pedigree.jar Manifest.txt pedigree/*.class pedigree/*.java
 ```
 
-*(Note : Le fichier `Manifest.txt` doit contenir la ligne `Main-Class: pedigree.Main` suivie d'un saut de ligne.)*
+
 
 ---
 
